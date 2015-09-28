@@ -1,0 +1,45 @@
+==========================================
+Soapy SDR plugin for Hack RF
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+
+The Soapy Hack RF project provides a plugin module to use the Hack RF device within the SoapySDR API and software that supports SoapySDR.
+
+.. contents:: SoapyHackRF table of contents
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Installers
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* This is a new module, no installers are available yet
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Install libhackrf - https://github.com/mossmann/hackrf/wiki
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+
+Or install Hack RF packages on Ubuntu:
+::
+
+    sudo add-apt-repository -y ppa:myriadrf/drivers
+    sudo apt-get install hackrf libhackrf-dev
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy Hack RF
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate libhackrf and SoapySDR development files on your system.
+The plugin module will be built and installed into the SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapyHackRF.git
+    cd SoapyHackRF
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
