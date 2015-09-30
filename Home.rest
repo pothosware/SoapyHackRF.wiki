@@ -44,3 +44,60 @@ The plugin module will be built and installed into the SoapySDR modules director
     cmake ..
     make
     sudo make install
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Probing Soapy Hack RF
+^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  SoapySDRUtil --probe="driver=hackrf"
+  ######################################################
+  ## Soapy SDR -- the SDR abstraction library
+  ######################################################
+ 
+  Probe device driver=hackrf
+ 
+  ----------------------------------------------------
+  -- Device identification
+  ----------------------------------------------------
+    driver=HackRF
+    hardware=HackRF One
+    buffer size=3.750000MB
+    clock source=internal
+    part id=a000cb3c005f4746
+    serial=0000000000000000457863c82e5f3f1f
+    version=2015.07.2
+ 
+  ----------------------------------------------------
+  -- Peripheral summary
+  ----------------------------------------------------
+    Channels: 1 Rx, 1 Tx
+    Timestamps: NO
+ 
+  ----------------------------------------------------
+  -- RX Channel 0
+  ----------------------------------------------------
+    Full-duplex: NO
+    Antennas: RX
+    Full gain range: [0, 103] dB
+      LNA gain range: [0, 40] dB
+      VGA gain range: [0, 62] dB
+      AMP gain range: [0, 1] dB
+    Full freq range: [0, 7250] MHz
+      RF freq range: [0, 7250] MHz
+    Sample rates: [1, 20] MHz
+    Filter bandwidths: [1.75, 28] MHz
+ 
+  ----------------------------------------------------
+  -- TX Channel 0
+  ----------------------------------------------------
+    Full-duplex: NO
+    Antennas: TX
+    Full gain range: [0, 48] dB
+      VGA gain range: [0, 47] dB
+      AMP gain range: [0, 1] dB
+    Full freq range: [0, 7250] MHz
+      RF freq range: [0, 7250] MHz
+    Sample rates: [1, 20] MHz
+    Filter bandwidths: [1.75, 28] MHz
