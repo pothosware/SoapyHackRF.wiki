@@ -25,6 +25,7 @@ Or install Hack RF packages on Ubuntu:
 ::
 
     sudo add-apt-repository -y ppa:myriadrf/drivers
+    sudo apt-get update
     sudo apt-get install hackrf libhackrf-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^
