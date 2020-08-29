@@ -55,51 +55,51 @@ Probing Soapy Radioberry
  
   Probe device driver=radioberry
  
-----------------------------------------------------
--- Device identification
-----------------------------------------------------
-  driver=radioberry
-  hardware=v2.0-beta4
-  firmwareVersion=0.1
-  gatewareVersion=0.0 
-  hardwareVersion=2.4
-  protocolVersion=1.58 
+	----------------------------------------------------
+	-- Device identification
+	----------------------------------------------------
+	  driver=radioberry
+	  hardware=v2.0-beta4
+	  firmwareVersion=0.1
+	  gatewareVersion=0.0 
+	  hardwareVersion=2.4
+	  protocolVersion=1.58 
 
-----------------------------------------------------
--- Peripheral summary
-----------------------------------------------------
-  Channels: 1 Rx, 1 Tx
-  Timestamps: NO
+	----------------------------------------------------
+	-- Peripheral summary
+	----------------------------------------------------
+	  Channels: 1 Rx, 1 Tx
+	  Timestamps: NO
 
-----------------------------------------------------
--- RX Channel 0
-----------------------------------------------------
-  Full-duplex: YES
-  Supports AGC: NO
-  Stream formats: CF32
-  Native format: CF32 [full-scale=2048]
-  Stream args:
-     * Buffer Size - Number of bytes per buffer, multiples of 512 only.
-       [key=bufflen, units=bytes, default=64, type=int]
-  Antennas: ANTENNA RX
-  Full gain range: [0, 0] dB
-  Full freq range: [0.01, 30] MHz
-  Sample rates: [0.048, 0.192] MSps
-  Filter bandwidths: 0.048, 0.096, 0.192 MHz
+	----------------------------------------------------
+	-- RX Channel 0
+	----------------------------------------------------
+	  Full-duplex: YES
+	  Supports AGC: NO
+	  Stream formats: CF32
+	  Native format: CF32 [full-scale=2048]
+	  Stream args:
+		 * Buffer Size - Number of bytes per buffer, multiples of 512 only.
+		   [key=bufflen, units=bytes, default=64, type=int]
+	  Antennas: ANTENNA RX
+	  Full gain range: [0, 0] dB
+	  Full freq range: [0.01, 30] MHz
+	  Sample rates: [0.048, 0.192] MSps
+	  Filter bandwidths: 0.048, 0.096, 0.192 MHz
 
-----------------------------------------------------
--- TX Channel 0
-----------------------------------------------------
-  Full-duplex: YES
-  Supports AGC: NO
-  Stream formats: CF32
-  Native format: CF32 [full-scale=32768]
-  Stream args:
-     * Buffer Size - Number of bytes per buffer, multiples of 512 only.
-       [key=bufflen, units=bytes, default=64, type=int]
-  Antennas: ANTENNA TX
-  Full gain range: [0, 0] dB
-  Full freq range: [0.01, 30] MHz
-  Sample rates: 0.048 MSps
-  Filter bandwidths: 0.048 MHz
+	----------------------------------------------------
+	-- TX Channel 0
+	----------------------------------------------------
+	  Full-duplex: YES
+	  Supports AGC: NO
+	  Stream formats: CF32
+	  Native format: CF32 [full-scale=32768]
+	  Stream args:
+		 * Buffer Size - Number of bytes per buffer, multiples of 512 only.
+		   [key=bufflen, units=bytes, default=64, type=int]
+	  Antennas: ANTENNA TX
+	  Full gain range: [0, 0] dB
+	  Full freq range: [0.01, 30] MHz
+	  Sample rates: 0.048 MSps
+	  Filter bandwidths: 0.048 MHz
 
